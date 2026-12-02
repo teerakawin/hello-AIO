@@ -46,3 +46,4 @@ ld -o hello hello.o
 
 # License
 See LICENSE
+no wonder
