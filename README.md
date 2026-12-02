@@ -9,18 +9,19 @@ Each implementation is independent and can be built separately.
 
 ## Implementations
 
-| Language | Build system | Directory |
+| Language | Build system / Assembler | Directory |
 |----------|--------------|-----------|
 | C        | CMake        | `c/cmake/` |
 | C        | Autotools    | `c/make/` |
-
+| Assembly | GNU assembler | `asm/x86_64-linux/` |
 
 ## Building
 
 ### C with CMake
 
 ```sh
-cmake -S c/cmake -B build/c-cmake
+cd c/cmake
+cmake -S . -B build/c-cmake
 cmake --build build/c-cmake
 ./build/c-cmake/hello
 ```
@@ -31,6 +32,15 @@ cd c/make
 ./autogen.sh
 ./configure
 make
+./hello
+```
+
+### assembly (x86_64) with GNU binutils
+
+```sh
+cd asm/x86_64-linux
+as -o hello.o hello.s
+ld -o hello hello.o
 ./hello
 ```
 
