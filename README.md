@@ -37,6 +37,24 @@ cd c/make
 make
 ./hello
 ```
+### C++ with CMake
+
+```sh
+cd cpp/cmake
+cmake -S . -B build
+cmake --build build
+./build/hello
+```
+
+### C++ with Autotools
+
+```sh
+cd cpp/make
+./autogen.sh
+./configure
+make
+./hello
+```
 
 ### assembly (x86_64) with GNU binutils
 
