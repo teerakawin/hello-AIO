@@ -13,7 +13,10 @@ Each implementation is independent and can be built separately.
 |----------|--------------|-----------|
 | C        | CMake        | `c/cmake/` |
 | C        | Autotools    | `c/make/` |
+| C++      | CMake        | `cpp/cmake` |
+| C++      | Autotools    | `cpp/make` |
 | Assembly | GNU assembler | `asm/x86_64-linux/` |
+
 
 ## Building
 
