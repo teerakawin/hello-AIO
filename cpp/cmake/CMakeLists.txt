@@ -31,3 +31,16 @@ install(TARGETS hello
 install(FILES hello.1
     DESTINATION ${CMAKE_INSTALL_MANDIR}/man1
 )
+
+include(CheckIncludeFileCXX)
+
+check_include_file_cxx("iostream" HAVE_IOSTREAM)
+check_include_file_cxx("string" HAVE_STRING)
+
+if(NOT HAVE_IOSTREAM)
+    message(FATAL_ERROR "iostream is required")
+endif()
+
+if(NOT HAVE_STRING)
+    message(FATAL_ERROR "string is required")
+endif()

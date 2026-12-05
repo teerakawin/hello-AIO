@@ -31,3 +31,16 @@ install(TARGETS hello
 install(FILES hello.1
     DESTINATION ${CMAKE_INSTALL_MANDIR}/man1
 )
+
+include(CheckIncludeFile)
+
+check_include_file("stdio.h" HAVE_STDIO_H)
+check_include_file("string.h" HAVE_STRING_H)
+
+if(NOT HAVE_STDIO_H)
+	message(FATAL_ERROR "stdio.h is required")
+endif()
+
+if(NOT HAVE_STRING_H)
+       	message(FATAL_ERROR "string.h is required")
+endif()
