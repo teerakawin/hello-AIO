@@ -1,0 +1,58 @@
+.TH HELLO 1 "November 2026" "hello 1.0.0" "User Commands"
+.SH NAME
+hello \- print a greeting
+.SH SYNOPSIS
+.B hello
+.RI [ options ]
+.RI [ message ]
+.SH DESCRIPTION
+.B hello
+prints a greeting or a user-specified message to standard output.
+.PP
+By default, the program prints
+.BR hello .
+.SH OPTIONS
+.TP
+.BR -h ", " --help
+Display version information and exit.
+.TP
+.BR -c " " MESSAGE ", " --change " " MESSAGE
+Change the output message.
+A message must be supplied after this option.
+.TP
+.BR -g " " MESSAGE ", " --greeting " " MESSAGE
+Does the same thing as "-c, --change"
+A message must be supplied after this option.
+.SH EXAMPLES
+Print the default greeting:
+.PP
+.nf
+hello
+.fi
+.PP
+Print a custom greeting:
+.PP
+.nf
+hello -c "Insert Something here i guess"
+.fi
+.PP
+hello -g "hello was made with rust"
+.fi
+.PP
+Print version information:
+.PP
+.nf
+hello --version
+.fi
+.SH EXIT STATUS
+.TP
+.B 0
+Success.
+.TP
+.B 1
+An unkown option was supplied or the change option is missing it's message.
+.SH AUTHOR
+Written by the hello project author.
+.SH BUGS
+Report bugs to teerakawin.d@gmail.com .
+

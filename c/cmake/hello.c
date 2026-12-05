@@ -22,7 +22,7 @@ int main(int argc, char *argv[]) {
         // Version
         else if (strcmp(argv[i], "--version") == 0 ||
                  strcmp(argv[i], "-v") == 0) {
-            printf("CMake hello version 1.0.0 (1.0.2)\n");
+            printf("hello version 1.0.0)\n");
             return 0;
         }
 

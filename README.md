@@ -16,6 +16,7 @@ Each implementation is independent and can be built separately.
 | C++      | CMake        | `cpp/cmake` |
 | C++      | Autotools    | `cpp/make` |
 | Assembly | GNU assembler | `asm/x86_64-linux/` |
+| Rust     | Cargo        | `rust/hello` |
 
 
 ## Building
@@ -65,6 +66,18 @@ ld -o hello hello.o
 ./hello
 ```
 
+### Rust
+
+```sh
+cd rust/hello
+cargo build
+```
+
+
+
 # License
 See LICENSE
 no wonder
+
+# Confusion
+See CONFUSION.md to see some creator/commiter notes
