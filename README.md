@@ -57,13 +57,21 @@ make
 ./hello
 ```
 
-### assembly (x86_64) with GNU binutils
+### Assembly (x86_64) with GNU binutils
 
 ```sh
 cd asm/x86_64-linux
 as -o hello.o hello.s
 ld -o hello hello.o
 ./hello
+```
+
+### Assembly (x86_64) with NASM
+
+```sh
+cd asm/x86_64-linux
+nasm -f elf64 hello.asm -o hello.o
+ld hello.o -o hello
 ```
 
 ### Rust

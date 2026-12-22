@@ -4,16 +4,11 @@ This file explains a few things that may be confusing when building or installin
 
 ## Assembly
 
-**Do not use NASM to assemble the x86-64 implementation.**
+**Do not use NASM to assemble the gnu version x86-64 implementation.**
 
-The assembly source uses GNU assembler (GNU binutils) syntax, not NASM syntax.
+The Reason is because people mostly confuse with hello.s was made for nasm USE GNU binutils.
+Read READMD.md for Building intrustion (god i can't spell)
 
-Build it with:
-
-```sh
-as -o hello.o hello.s
-ld -o hello hello.o
-```
 
 ## Installing
 
@@ -42,3 +37,6 @@ cmake --install build
 ```
 
 **Note:** Installation requires the project to define the appropriate install rules. A configured prefix alone does not create those rules.
+
+### Author (writer)
+commiter: teerakawin
