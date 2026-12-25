@@ -13,10 +13,13 @@ Each implementation is independent and can be built separately.
 |----------|--------------|-----------|
 | C        | CMake        | `c/cmake/` |
 | C        | Autotools    | `c/make/` |
+| C        | Meson        | `c/meson` |
 | C++      | CMake        | `cpp/cmake` |
 | C++      | Autotools    | `cpp/make` |
+| C++      | Meson        | `cpp/meson` |
 | Assembly | GNU assembler | `asm/x86_64-linux/` |
 | Rust     | Cargo        | `rust/hello` |
+| Python   | Autotools    | `python/make` |
 
 
 ## Building
@@ -38,6 +41,17 @@ cd c/make
 make
 ./hello
 ```
+
+### C with Meson
+
+```sh
+cd c/meson
+meson setup build
+cd build
+meson compile
+./hello
+```
+
 ### C++ with CMake
 
 ```sh
@@ -54,6 +68,16 @@ cd cpp/make
 ./autogen.sh
 ./configure
 make
+./hello
+```
+
+### C++ with Meson
+
+```sh
+cd cpp/meson
+meson setup build
+cd build
+meson compile
 ./hello
 ```
 
@@ -80,6 +104,9 @@ ld hello.o -o hello
 cd rust/hello
 cargo build
 ```
+
+### Python with Autotools
+im sorry but i forgot how :sob:
 
 
 
